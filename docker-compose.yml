@@ -1,0 +1,14 @@
+services:
+  accesshub-api:
+    build: .
+
+    container_name: accesshub-api
+
+    ports:
+      - "3000:3000"
+
+    volumes:
+      - .:/app
+      - /app/node_modules
+
+    command: npm run dev
