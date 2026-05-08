@@ -3,7 +3,7 @@ import express from "express"
 const app = express();
 
 app.get("/", (req, res) => {
-    res.send("Bem-Vindo ao curso de Node.js");
+    res.send("Bem-Vindo ao AccessHub-API. Uma api para conexão com sistemas de Iot.");
 })
 
 app.listen(3000, () => {
